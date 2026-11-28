@@ -33,3 +33,39 @@
 **Professores(as)**: Bruno e Murilo
 
 &emsp;Com os feedbacks, percebemos que talvez estejamos expandindo o projeto para além do possível, considerando tempo e número de integrantes. Vamos conversar sobre como podemos deixar a experiência mais enxulta, mas sem perder o sentido.
+
+## Semana 2
+
+### 23/11/26
+
+**Professor(a)**: Murilo
+
+&emsp;Começamos a desenvolver a experiência. Fiz o vestiário com a venda, a primeira cena. 
+
+&emsp;Tínhamos algumas dúvidas quanto à área necessária para ter uma experiência confortável, decidimos deixar como 3x3m o default, mas vamos tentar deixar personalizável depois. 
+
+## 24/11/26
+
+**Professor(a)**: Murilo 
+
+&emsp;Usamos a aula para pensar melhor nas mecânicas. Definimos temporariamente alguns botões e movimentos, apenas por comunicação, mas ainda vamos testar a usabilidade.
+
+## 25/11/26
+
+**Professor(a)**: Bruno
+
+&emsp;Durante a aula, pude visualizar melhor a cronologia dos eventos/fatos da nossa experiência. Esse momento me permitiu esclarecer algumas ideias que ainda estavam "nebulosas" no planejamento.
+
+&emsp;Nesse dia, Laura me avisou que estava doente e não ia conseguir ir para a faculdade, mas que poderia falar com ela qualquer coisa.
+
+## 26/11/26
+
+**Professor(a)**: Fabi
+
+&emsp;Durante a aula, entendi melhor algumas propriedades usadas no Meta Quest, o que facilitou na hora de codar, já que, agora, sabia mais sobre como fazer uma experiência realmente imersiva.
+
+## 27/11/26 - [APRESENTAÇÃO 2]
+
+**Professores**: todos do mundo
+
+&emsp;A apresentação não saiu como planejado, já que a projeção estava com delay. Não conseguimos mostrar tudo que queríamos e pretendemos conversar melhor com os professorenos próximos encontros, para explicarmos individualmente.
